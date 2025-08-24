@@ -1,0 +1,49 @@
+python simulatory.py                                                                                                                             [191/191]
+[2025-07-04 21:27:24,849] Running policy=lru, workload=small, zipf_s=0.8, weights=N/A
+[2025-07-04 21:27:24,929] Generated 1000 files of 10 KB each in edge_data
+[2025-07-04 21:27:27,486] Evicted 488 files from edge to cloud for policy=lru
+[2025-07-04 21:27:27,639] Finished run: latency=0.0271s, hit_ratio=0.7678
+[2025-07-04 21:27:27,662] Running policy=lru, workload=small, zipf_s=1.2, weights=N/A
+[2025-07-04 21:27:27,739] Generated 1000 files of 10 KB each in edge_data
+[2025-07-04 21:27:30,248] Evicted 488 files from edge to cloud for policy=lru
+[2025-07-04 21:27:30,339] Finished run: latency=0.0133s, hit_ratio=0.9124
+[2025-07-04 21:27:30,368] Running policy=lru, workload=small, zipf_s=1.5, weights=N/A
+[2025-07-04 21:27:30,446] Generated 1000 files of 10 KB each in edge_data
+[2025-07-04 21:27:32,942] Evicted 488 files from edge to cloud for policy=lru
+[2025-07-04 21:27:33,012] Finished run: latency=0.0094s, hit_ratio=0.9540
+[2025-07-04 21:27:33,033] Running policy=lru, workload=medium, zipf_s=0.8, weights=N/A
+[2025-07-04 21:27:33,669] Generated 10000 files of 5 KB each in edge_data
+[2025-07-04 21:32:22,686] Evicted 5904 files from edge to cloud for policy=lru
+[2025-07-04 21:32:27,147] Finished run: latency=0.0295s, hit_ratio=0.7418
+[2025-07-04 21:32:27,470] Running policy=lru, workload=medium, zipf_s=1.2, weights=N/A
+[2025-07-04 21:32:28,129] Generated 10000 files of 5 KB each in edge_data
+[2025-07-04 21:37:16,424] Evicted 5904 files from edge to cloud for policy=lru
+[2025-07-04 21:37:17,654] Finished run: latency=0.0120s, hit_ratio=0.9265
+[2025-07-04 21:37:17,965] Running policy=lru, workload=medium, zipf_s=1.5, weights=N/A
+[2025-07-04 21:37:18,624] Generated 10000 files of 5 KB each in edge_data
+[2025-07-04 21:42:04,834] Evicted 5904 files from edge to cloud for policy=lru
+[2025-07-04 21:42:05,301] Finished run: latency=0.0075s, hit_ratio=0.9739
+[2025-07-04 21:42:05,606] Running policy=lru, workload=large, zipf_s=0.8, weights=N/A
+[2025-07-04 21:42:08,341] Generated 50000 files of 2 KB each in edge_data
+[2025-07-04 23:30:39,508] Evicted 24400 files from edge to cloud for policy=lru
+[2025-07-04 23:32:22,595] Finished run: latency=0.0231s, hit_ratio=0.8092
+[2025-07-04 23:32:24,416] Running policy=lru, workload=large, zipf_s=1.2, weights=N/A
+[2025-07-04 23:32:27,052] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 01:20:42,354] Evicted 24400 files from edge to cloud for policy=lru
+[2025-07-05 01:20:59,256] Finished run: latency=0.0102s, hit_ratio=0.9457
+[2025-07-05 01:21:00,883] Running policy=lru, workload=large, zipf_s=1.5, weights=N/A
+[2025-07-05 01:21:03,419] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 03:09:12,182] Evicted 24400 files from edge to cloud for policy=lru
+[2025-07-05 03:09:15,599] Finished run: latency=0.0065s, hit_ratio=0.9838
+[2025-07-05 03:09:17,029] Running policy=lru, workload=xlarge, zipf_s=0.8, weights=N/A
+[2025-07-05 03:09:22,111] Generated 100000 files of 1 KB each in edge_data
+[2025-07-05 10:29:14,965] Evicted 48800 files from edge to cloud for policy=lru
+[2025-07-05 10:35:53,099] Finished run: latency=0.0229s, hit_ratio=0.8115
+[2025-07-05 10:35:56,738] Running policy=lru, workload=xlarge, zipf_s=1.2, weights=N/A
+[2025-07-05 10:36:01,951] Generated 100000 files of 1 KB each in edge_data
+[2025-07-05 17:55:30,671] Evicted 48800 files from edge to cloud for policy=lru
+[2025-07-05 17:56:29,308] Finished run: latency=0.0097s, hit_ratio=0.9504
+[2025-07-05 17:56:32,558] Running policy=lru, workload=xlarge, zipf_s=1.5, weights=N/A
+[2025-07-05 17:56:37,393] Generated 100000 files of 1 KB each in edge_data
+[2025-07-06 01:18:19,508] Evicted 48800 files from edge to cloud for policy=lru
+[2025-07-06 01:18:28,236] Finished run: latency=0.0063s, hit_ratio=0.9866

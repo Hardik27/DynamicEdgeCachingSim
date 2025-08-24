@@ -1,0 +1,197 @@
+
+python simulatory.py
+[2025-07-05 07:52:06,268] Running policy=hybrid, workload=small, zipf_s=0.8, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:06,347] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:08,894] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:09,050] Finished run: latency=0.0268s, hit_ratio=0.7702
+[2025-07-05 07:52:09,072] Running policy=hybrid, workload=small, zipf_s=0.8, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:09,148] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:11,685] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:11,841] Finished run: latency=0.0257s, hit_ratio=0.7826
+[2025-07-05 07:52:11,870] Running policy=hybrid, workload=small, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 07:52:11,950] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:14,493] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:14,646] Finished run: latency=0.0251s, hit_ratio=0.7888
+[2025-07-05 07:52:14,667] Running policy=hybrid, workload=small, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 07:52:14,743] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:17,280] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:17,438] Finished run: latency=0.0255s, hit_ratio=0.7844
+[2025-07-05 07:52:17,459] Running policy=hybrid, workload=small, zipf_s=1.2, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:17,535] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:20,046] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:20,138] Finished run: latency=0.0137s, hit_ratio=0.9080
+[2025-07-05 07:52:20,158] Running policy=hybrid, workload=small, zipf_s=1.2, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:20,236] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:22,751] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:22,841] Finished run: latency=0.0134s, hit_ratio=0.9116
+[2025-07-05 07:52:22,862] Running policy=hybrid, workload=small, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 07:52:22,954] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:25,479] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:25,569] Finished run: latency=0.0131s, hit_ratio=0.9150
+[2025-07-05 07:52:25,590] Running policy=hybrid, workload=small, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 07:52:25,666] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:28,184] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:28,274] Finished run: latency=0.0139s, hit_ratio=0.9058
+[2025-07-05 07:52:28,296] Running policy=hybrid, workload=small, zipf_s=1.5, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:28,372] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:30,873] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:30,943] Finished run: latency=0.0091s, hit_ratio=0.9568
+[2025-07-05 07:52:30,964] Running policy=hybrid, workload=small, zipf_s=1.5, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:31,042] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:33,550] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:33,617] Finished run: latency=0.0086s, hit_ratio=0.9624
+[2025-07-05 07:52:33,638] Running policy=hybrid, workload=small, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 07:52:33,715] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:36,219] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:36,288] Finished run: latency=0.0093s, hit_ratio=0.9544
+[2025-07-05 07:52:36,309] Running policy=hybrid, workload=small, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 07:52:36,385] Generated 1000 files of 10 KB each in edge_data
+[2025-07-05 07:52:38,884] Evicted 488 files from edge to cloud for policy=hybrid
+[2025-07-05 07:52:38,952] Finished run: latency=0.0094s, hit_ratio=0.9542
+[2025-07-05 07:52:38,973] Running policy=hybrid, workload=medium, zipf_s=0.8, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:52:39,583] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 07:57:31,871] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 07:57:36,487] Finished run: latency=0.0299s, hit_ratio=0.7377
+[2025-07-05 07:57:36,852] Running policy=hybrid, workload=medium, zipf_s=0.8, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 07:57:37,457] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:02:32,012] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:02:36,566] Finished run: latency=0.0301s, hit_ratio=0.7358
+[2025-07-05 08:02:36,926] Running policy=hybrid, workload=medium, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 08:02:37,537] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:07:33,640] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:07:38,233] Finished run: latency=0.0293s, hit_ratio=0.7441
+[2025-07-05 08:07:38,595] Running policy=hybrid, workload=medium, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 08:07:39,198] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:12:36,000] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:12:40,685] Finished run: latency=0.0291s, hit_ratio=0.7468
+[2025-07-05 08:12:41,044] Running policy=hybrid, workload=medium, zipf_s=1.2, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 08:12:41,646] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:17:36,464] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:17:37,707] Finished run: latency=0.0121s, hit_ratio=0.9257
+[2025-07-05 08:17:38,018] Running policy=hybrid, workload=medium, zipf_s=1.2, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 08:17:38,635] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:22:32,155] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:22:33,333] Finished run: latency=0.0119s, hit_ratio=0.9270
+[2025-07-05 08:22:33,634] Running policy=hybrid, workload=medium, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 08:22:34,237] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:27:28,766] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:27:29,989] Finished run: latency=0.0120s, hit_ratio=0.9263
+[2025-07-05 08:27:30,292] Running policy=hybrid, workload=medium, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 08:27:30,894] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:32:24,197] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:32:25,406] Finished run: latency=0.0120s, hit_ratio=0.9266
+[2025-07-05 08:32:25,709] Running policy=hybrid, workload=medium, zipf_s=1.5, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 08:32:26,317] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:37:19,568] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:37:20,027] Finished run: latency=0.0075s, hit_ratio=0.9741
+[2025-07-05 08:37:20,323] Running policy=hybrid, workload=medium, zipf_s=1.5, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 08:37:20,928] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:42:13,690] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:42:14,139] Finished run: latency=0.0073s, hit_ratio=0.9755
+[2025-07-05 08:42:14,434] Running policy=hybrid, workload=medium, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 08:42:15,090] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:47:08,915] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:47:09,381] Finished run: latency=0.0075s, hit_ratio=0.9732
+[2025-07-05 08:47:09,673] Running policy=hybrid, workload=medium, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 08:47:10,275] Generated 10000 files of 5 KB each in edge_data
+[2025-07-05 08:52:02,009] Evicted 5904 files from edge to cloud for policy=hybrid
+[2025-07-05 08:52:02,474] Finished run: latency=0.0074s, hit_ratio=0.9749
+[2025-07-05 08:52:02,770] Running policy=hybrid, workload=large, zipf_s=0.8, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 08:52:05,278] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 10:42:27,113] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 10:44:10,574] Finished run: latency=0.0234s, hit_ratio=0.8065
+[2025-07-05 10:44:12,402] Running policy=hybrid, workload=large, zipf_s=0.8, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 10:44:14,872] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 12:36:03,094] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 12:37:44,829] Finished run: latency=0.0231s, hit_ratio=0.8093
+[2025-07-05 12:37:46,595] Running policy=hybrid, workload=large, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 12:37:49,006] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 14:29:47,449] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 14:31:29,993] Finished run: latency=0.0236s, hit_ratio=0.8046
+[2025-07-05 14:31:31,764] Running policy=hybrid, workload=large, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 14:31:34,258] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 16:23:48,396] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 16:25:31,080] Finished run: latency=0.0232s, hit_ratio=0.8080
+[2025-07-05 16:25:32,876] Running policy=hybrid, workload=large, zipf_s=1.2, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 16:25:35,360] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 18:17:13,981] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 18:17:31,498] Finished run: latency=0.0101s, hit_ratio=0.9458
+[2025-07-05 18:17:33,075] Running policy=hybrid, workload=large, zipf_s=1.2, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 18:17:35,645] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 20:07:46,544] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 20:08:03,681] Finished run: latency=0.0101s, hit_ratio=0.9463
+[2025-07-05 20:08:05,352] Running policy=hybrid, workload=large, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-05 20:08:07,939] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 21:58:54,447] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 21:59:12,263] Finished run: latency=0.0102s, hit_ratio=0.9454
+[2025-07-05 21:59:13,928] Running policy=hybrid, workload=large, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-05 21:59:16,386] Generated 50000 files of 2 KB each in edge_data
+[2025-07-05 23:52:08,455] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-05 23:52:25,703] Finished run: latency=0.0103s, hit_ratio=0.9438
+[2025-07-05 23:52:27,463] Running policy=hybrid, workload=large, zipf_s=1.5, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-05 23:52:30,011] Generated 50000 files of 2 KB each in edge_data
+[2025-07-06 01:44:42,029] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-06 01:44:45,395] Finished run: latency=0.0065s, hit_ratio=0.9845
+[2025-07-06 01:44:46,860] Running policy=hybrid, workload=large, zipf_s=1.5, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-06 01:44:49,423] Generated 50000 files of 2 KB each in edge_data
+[2025-07-06 03:38:54,990] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-06 03:38:58,891] Finished run: latency=0.0065s, hit_ratio=0.9844
+[2025-07-06 03:39:00,667] Running policy=hybrid, workload=large, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-06 03:39:03,203] Generated 50000 files of 2 KB each in edge_data
+[2025-07-06 05:31:16,099] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-06 05:31:19,347] Finished run: latency=0.0065s, hit_ratio=0.9846
+[2025-07-06 05:31:20,953] Running policy=hybrid, workload=large, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-06 05:31:23,408] Generated 50000 files of 2 KB each in edge_data
+[2025-07-06 07:24:25,523] Evicted 24400 files from edge to cloud for policy=hybrid
+[2025-07-06 07:24:28,927] Finished run: latency=0.0066s, hit_ratio=0.9836
+[2025-07-06 07:24:30,532] Running policy=hybrid, workload=xlarge, zipf_s=0.8, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-06 07:24:35,251] Generated 100000 files of 1 KB each in edge_data
+[2025-07-06 14:54:35,933] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-06 15:01:26,855] Finished run: latency=0.0231s, hit_ratio=0.8099
+[2025-07-06 15:01:30,551] Running policy=hybrid, workload=xlarge, zipf_s=0.8, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-06 15:01:35,420] Generated 100000 files of 1 KB each in edge_data
+[2025-07-06 22:34:32,360] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-06 22:41:10,461] Finished run: latency=0.0231s, hit_ratio=0.8095
+[2025-07-06 22:41:14,069] Running policy=hybrid, workload=xlarge, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-06 22:41:18,763] Generated 100000 files of 1 KB each in edge_data
+[2025-07-07 06:12:43,899] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-07 06:19:19,958] Finished run: latency=0.0230s, hit_ratio=0.8100
+[2025-07-07 06:19:23,409] Running policy=hybrid, workload=xlarge, zipf_s=0.8, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-07 06:19:28,158] Generated 100000 files of 1 KB each in edge_data
+[2025-07-07 13:52:21,130] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-07 13:59:04,737] Finished run: latency=0.0232s, hit_ratio=0.8089
+[2025-07-07 13:59:08,647] Running policy=hybrid, workload=xlarge, zipf_s=1.2, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-07 13:59:13,322] Generated 100000 files of 1 KB each in edge_data
+[2025-07-07 21:26:53,577] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-07 21:27:52,930] Finished run: latency=0.0098s, hit_ratio=0.9497
+[2025-07-07 21:27:56,262] Running policy=hybrid, workload=xlarge, zipf_s=1.2, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-07 21:28:01,137] Generated 100000 files of 1 KB each in edge_data
+[2025-07-08 04:57:35,673] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-08 04:58:34,929] Finished run: latency=0.0097s, hit_ratio=0.9501
+[2025-07-08 04:58:38,537] Running policy=hybrid, workload=xlarge, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-08 04:58:43,249] Generated 100000 files of 1 KB each in edge_data
+[2025-07-08 12:25:30,630] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-08 12:26:27,368] Finished run: latency=0.0098s, hit_ratio=0.9499
+[2025-07-08 12:26:30,716] Running policy=hybrid, workload=xlarge, zipf_s=1.2, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-08 12:26:35,735] Generated 100000 files of 1 KB each in edge_data
+[2025-07-08 19:55:35,679] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-08 19:56:31,985] Finished run: latency=0.0098s, hit_ratio=0.9498
+[2025-07-08 19:56:35,293] Running policy=hybrid, workload=xlarge, zipf_s=1.5, weights={'time': 0.4, 'size': 0.3, 'age': 0.2, 'freq': 0.1}
+[2025-07-08 19:56:40,003] Generated 100000 files of 1 KB each in edge_data
+[2025-07-09 03:23:39,336] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-09 03:23:48,582] Finished run: latency=0.0062s, hit_ratio=0.9871
+[2025-07-09 03:23:52,126] Running policy=hybrid, workload=xlarge, zipf_s=1.5, weights={'time': 0.2, 'size': 0.5, 'age': 0.2, 'freq': 0.1}
+[2025-07-09 03:23:57,197] Generated 100000 files of 1 KB each in edge_data
+[2025-07-09 10:48:03,749] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-09 10:48:12,073] Finished run: latency=0.0062s, hit_ratio=0.9875
+[2025-07-09 10:48:15,150] Running policy=hybrid, workload=xlarge, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.5, 'freq': 0.1}
+[2025-07-09 10:48:20,063] Generated 100000 files of 1 KB each in edge_data
+[2025-07-09 18:14:28,421] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-09 18:14:37,293] Finished run: latency=0.0062s, hit_ratio=0.9869
+[2025-07-09 18:14:40,396] Running policy=hybrid, workload=xlarge, zipf_s=1.5, weights={'time': 0.2, 'size': 0.2, 'age': 0.2, 'freq': 0.4}
+[2025-07-09 18:14:45,338] Generated 100000 files of 1 KB each in edge_data
+[2025-07-10 01:38:34,502] Evicted 48800 files from edge to cloud for policy=hybrid
+[2025-07-10 01:38:44,056] Finished run: latency=0.0062s, hit_ratio=0.9870
+[2025-07-10 01:38:44,098] :white_check_mark: Completed all evaluations. Results saved to eval_results.csv
+[hardik.ruparel@hardik-ruparel-1 hybrid-edge-cache-logger-hybrid-eviction]$ vi eval_results.csv
+[hardik.ruparel@hardik-ruparel-1 hybrid-edge-cache-logger-hybrid-eviction]$ vi eval_results.csv
